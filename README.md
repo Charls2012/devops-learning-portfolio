@@ -1,6 +1,7 @@
 # DevOps Learning Portfolio
 
 ## About me
+
 I am learning DevOps through hands-on projects and practical exercises.
 
 ## Technologies
